@@ -1,0 +1,367 @@
+/* ===== ABOUT HERO ===== */
+.about-hero {
+  padding: 60px 0 20px;
+  text-align: center;
+  background: var(--gradient-hero);
+}
+
+.about-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  margin-top: 12px;
+}
+
+.about-subtitle {
+  font-size: 17px;
+  color: var(--text-secondary);
+  margin-top: 8px;
+}
+
+/* ===== ABOUT GRID ===== */
+.about-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.about-card {
+  padding: 28px;
+}
+
+.about-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.about-card-icon {
+  font-size: 28px;
+}
+
+.about-card-header h2 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Source Info */
+.source-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.source-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.source-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent-blue);
+  font-weight: 600;
+  font-size: 14px;
+  transition: color var(--transition-fast);
+}
+
+.source-link:hover {
+  color: var(--accent-cyan);
+}
+
+.source-desc {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* Stat Big */
+.stat-big {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 100%;
+  text-align: center;
+}
+
+.stat-big-icon {
+  font-size: 32px;
+}
+
+.stat-big-value {
+  font-size: 40px;
+  font-weight: 900;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.stat-big-label {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ===== FEATURES TABLE ===== */
+.features-table-wrapper {
+  padding: 4px;
+  overflow: hidden;
+}
+
+.features-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.features-table th,
+.features-table td {
+  padding: 14px 20px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 14px;
+}
+
+.features-table th {
+  background: rgba(255, 255, 255, 0.03);
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-secondary);
+}
+
+.features-table td code {
+  background: rgba(59, 130, 246, 0.12);
+  color: var(--accent-blue);
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.features-table .target-row {
+  background: rgba(59, 130, 246, 0.05);
+}
+
+.features-table .target-row td code {
+  background: rgba(236, 72, 153, 0.15);
+  color: var(--accent-pink);
+}
+
+.features-table tr:last-child td {
+  border-bottom: none;
+}
+
+.features-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+/* ===== PREVIEW TABLE ===== */
+.preview-table-wrapper {
+  padding: 4px;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.preview-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.preview-table th,
+.preview-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 13px;
+}
+
+.preview-table th {
+  background: rgba(255, 255, 255, 0.03);
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-secondary);
+  position: sticky;
+  top: 0;
+}
+
+.preview-table td {
+  color: var(--text-secondary);
+}
+
+.preview-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.preview-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* ===== PERFORMANCE GRID ===== */
+.perf-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.perf-card {
+  padding: 28px;
+  position: relative;
+  overflow: hidden;
+}
+
+.perf-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+}
+
+.perf-card-green::before {
+  background: linear-gradient(90deg, #10b981, #06b6d4);
+}
+
+.perf-card-blue::before {
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+}
+
+.perf-card-purple::before {
+  background: linear-gradient(90deg, #8b5cf6, #ec4899);
+}
+
+.perf-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.perf-icon {
+  font-size: 28px;
+}
+
+.perf-card-header h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.perf-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.perf-metric {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.perf-label {
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.perf-value {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.perf-value.good {
+  color: var(--accent-green);
+}
+
+.perf-value.ok {
+  color: var(--accent-orange);
+}
+
+.perf-value.bad {
+  color: var(--accent-pink);
+}
+
+/* Performance Bar */
+.perf-bar-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.perf-bar {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.perf-bar-fill {
+  height: 100%;
+  background: var(--gradient-primary);
+  border-radius: 4px;
+  transition: width 1s ease;
+}
+
+.perf-bar-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+/* ===== LOADING ===== */
+.loading-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  gap: 16px;
+  color: var(--text-secondary);
+}
+
+.loader {
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--border-subtle);
+  border-top-color: var(--accent-blue);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .about-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .about-card-wide {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-card-wide {
+    grid-column: span 1;
+  }
+  .perf-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "feature_columns": [
+    "Model",
+    "battery_health",
+    "battery_renew",
+    "screen_replacement",
+    "display_replacement",
+    "storage",
+    "colour",
+    "backglass_damages",
+    "screen_damages",
+    "availability",
+    "ios_updates",
+    "Months_since_release",
+    "Exchange_rate_1_USD_to_LKR"
+  ],
+  "cat_cols": [
+    "Model",
+    "colour",
+    "screen_damages",
+    "availability"
+  ],
+  "bool_cols": [
+    "battery_renew",
+    "screen_replacement",
+    "display_replacement",
+    "backglass_damages",
+    "ios_updates"
+  ],
+  "num_cols": [
+    "battery_health",
+    "storage",
+    "Months_since_release",
+    "Exchange_rate_1_USD_to_LKR"
+  ],
+  "col_info": {
+    "Model": [
+      "iphone 11",
+      "iphone 11 pro",
+      "iphone 11 pro max",
+      "iphone 12",
+      "iphone 12 mini",
+      "iphone 12 pro",
+      "iphone 12 pro max",
+      "iphone 13",
+      "iphone 13 mini",
+      "iphone 13 pro",
+      "iphone 13 pro max",
+      "iphone 14",
+      "iphone 14 plus",
+      "iphone 14 pro",
+      "iphone 14 pro max",
+      "iphone 15",
+      "iphone 15 pro",
+      "iphone 15 pro max",
+      "iphone 6s",
+      "iphone 6s plus",
+      "iphone 7",
+      "iphone 7 plus",
+      "iphone 8",
+      "iphone 8 plus",
+      "iphone se 2",
+      "iphone se 3",
+      "iphone x",
+      "iphone xr",
+      "iphone xs",
+      "iphone xs max"
+    ],
+    "colour": [
+      "Black",
+      "Blue",
+      "Deep Purple",
+      "Gold",
+      "Graphite",
+      "Green",
+      "Jet Black",
+      "Matte Black",
+      "Midnight",
+      "Midnight Green",
+      "Pacific Blue",
+      "Pink",
+      "Purple",
+      "Red",
+      "Rose Gold",
+      "Sierra Blue",
+      "Silver",
+      "Space Black",
+      "Space Gray",
+      "Starlight",
+      "Titanium",
+      "White",
+      "Yellow"
+    ],
+    "screen_damages": [
+      "light",
+      "undamaged"
+    ],
+    "availability": [
+      "full-set",
+      "phone-only"
+    ],
+    "battery_renew": [
+      true,
+      false
+    ],
+    "screen_replacement": [
+      true,
+      false
+    ],
+    "display_replacement": [
+      true,
+      false
+    ],
+    "backglass_damages": [
+      true,
+      false
+    ],
+    "ios_updates": [
+      true,
+      false
+    ],
+    "battery_health": {
+      "min": 62.0,
+      "max": 100.0,
+      "mean": 91.58804523424878,
+      "unique": null
+    },
+    "storage": {
+      "min": 32.0,
+      "max": 512.0,
+      "mean": 192.36187399030695,
+      "unique": [
+        32,
+        64,
+        128,
+        256,
+        512
+      ]
+    },
+    "Months_since_release": {
+      "min": 2.0,
+      "max": 110.0,
+      "mean": 44.24232633279483,
+      "unique": null
+    },
+    "Exchange_rate_1_USD_to_LKR": {
+      "min": 293.0027,
+      "max": 363.3,
+      "mean": 322.91454959612275,
+      "unique": [
+        293.0027,
+        293.4102,
+        296.8561,
+        306.0182,
+        308.83,
+        321.65,
+        323.9902,
+        327.6173,
+        341.85,
+        363.11,
+        363.3
+      ]
+    }
+  }
+}

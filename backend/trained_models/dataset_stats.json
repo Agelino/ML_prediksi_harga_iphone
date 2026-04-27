@@ -1,0 +1,74 @@
+{
+  "total_rows": 619,
+  "total_columns": 14,
+  "columns": [
+    "Model",
+    "battery_health",
+    "battery_renew",
+    "screen_replacement",
+    "display_replacement",
+    "storage",
+    "colour",
+    "backglass_damages",
+    "screen_damages",
+    "availability",
+    "ios_updates",
+    "Months_since_release",
+    "Exchange_rate_1_USD_to_LKR",
+    "current_price(LKR)"
+  ],
+  "target_column": "current_price(LKR)",
+  "description": {
+    "battery_health": {
+      "count": 619.0,
+      "mean": 91.58804523424878,
+      "std": 8.086901744776288,
+      "min": 62.0,
+      "25%": 88.0,
+      "50%": 93.0,
+      "75%": 98.0,
+      "max": 100.0
+    },
+    "storage": {
+      "count": 619.0,
+      "mean": 192.36187399030695,
+      "std": 148.70094954366627,
+      "min": 32.0,
+      "25%": 64.0,
+      "50%": 128.0,
+      "75%": 256.0,
+      "max": 512.0
+    },
+    "Months_since_release": {
+      "count": 619.0,
+      "mean": 44.24232633279483,
+      "std": 24.12694484841745,
+      "min": 2.0,
+      "25%": 26.0,
+      "50%": 43.0,
+      "75%": 62.0,
+      "max": 110.0
+    },
+    "Exchange_rate_1_USD_to_LKR": {
+      "count": 619.0,
+      "mean": 322.91454959612275,
+      "std": 23.829016884365682,
+      "min": 293.0027,
+      "25%": 306.0182,
+      "50%": 321.65,
+      "75%": 341.85,
+      "max": 363.3
+    },
+    "current_price(LKR)": {
+      "count": 619.0,
+      "mean": 108864.84652665589,
+      "std": 55424.03530143335,
+      "min": 16920.0,
+      "25%": 72800.0,
+      "50%": 100800.0,
+      "75%": 132850.0,
+      "max": 424000.0
+    }
+  },
+  "source": "https://www.kaggle.com/datasets/malithlekamge/iphone-resale-price-prediction-dataset"
+}

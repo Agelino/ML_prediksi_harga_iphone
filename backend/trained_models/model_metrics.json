@@ -1,0 +1,33 @@
+{
+  "Decision Tree": {
+    "mae": 5402.5,
+    "mse": 64258176.61290322,
+    "rmse": 8016.119797813854,
+    "r2": 0.9765531966434835,
+    "best_params": {
+      "max_depth": "15",
+      "min_samples_leaf": "1",
+      "min_samples_split": "2"
+    }
+  },
+  "Random Forest": {
+    "mae": 3958.165766512196,
+    "mse": 38185210.33866017,
+    "rmse": 6179.418284811295,
+    "r2": 0.9860668141374245,
+    "best_params": {
+      "max_depth": "10",
+      "min_samples_split": "2",
+      "n_estimators": "200"
+    }
+  },
+  "Ridge Regression": {
+    "mae": 19427.154911177135,
+    "mse": 763683375.7140261,
+    "rmse": 27634.821796313907,
+    "r2": 0.7213438836760904,
+    "best_params": {
+      "alpha": "1"
+    }
+  }
+}
