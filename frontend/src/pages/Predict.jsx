@@ -68,11 +68,7 @@ function Predict() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           model_name: selectedModel,
-          features: {
-            ...formData,
-            // Konversi IDR ke LKR sebelum kirim ke model
-            Exchange_rate_1_USD_to_LKR: formData.Exchange_rate_1_USD_to_LKR / LKR_TO_IDR,
-          },
+          features: formData,
         }),
       })
       const data = await res.json()
@@ -94,9 +90,6 @@ function Predict() {
     { name: 'Ridge Regression', icon: '📈', color: 'purple' },
   ]
 
-  // Kurs konversi: 1 LKR ≈ 50 IDR (Rupiah)
-  const LKR_TO_IDR = 50
-
   const fieldLabels = {
     'Model': '📱 Model iPhone',
     'battery_health': '🔋 Kesehatan Baterai (%)',
@@ -110,7 +103,6 @@ function Predict() {
     'availability': '📦 Kelengkapan',
     'ios_updates': '⬆️ Dukungan Update iOS',
     'Months_since_release': '📅 Bulan Sejak Rilis',
-    'Exchange_rate_1_USD_to_LKR': '💱 Kurs Tukar (USD ke IDR)',
   }
 
   if (loading) {
@@ -214,7 +206,7 @@ function Predict() {
                       </div>
                     )}
 
-                    {isNum && info.unique && col !== 'Exchange_rate_1_USD_to_LKR' && (
+                    {isNum && info.unique && (
                       <select
                         id={`input-${col}`}
                         className="form-select"
@@ -225,20 +217,6 @@ function Predict() {
                           <option key={v} value={v}>{v}</option>
                         ))}
                       </select>
-                    )}
-
-                    {col === 'Exchange_rate_1_USD_to_LKR' && (
-                      <input
-                        type="number"
-                        id={`input-${col}`}
-                        className="form-input"
-                        value={formData[col] || ''}
-                        onChange={e => handleChange(col, parseFloat(e.target.value) || 0)}
-                        placeholder="Contoh: 16300"
-                        min={10000}
-                        max={25000}
-                        step="1"
-                      />
                     )}
 
                     {isNum && !info.unique && (
@@ -297,10 +275,10 @@ function Predict() {
               <div className="result-main">
                 <span className="result-label">Estimasi Harga</span>
                 <span className="result-price">
-                  Rp {(result.prediction * LKR_TO_IDR).toLocaleString('id-ID', { maximumFractionDigits: 0 })}
+                  Rp {Number(result.prediction_idr).toLocaleString('id-ID', { maximumFractionDigits: 0 })}
                 </span>
                 <span className="result-idr">
-                  ≈ LKR {result.prediction.toLocaleString('id-ID', { maximumFractionDigits: 0 })}
+                  (Konversi dari LKR {Number(result.prediction_lkr).toLocaleString('id-ID', { maximumFractionDigits: 0 })})
                 </span>
               </div>
               <div className="result-details">
@@ -322,6 +300,14 @@ function Predict() {
                         {result.metrics.mae.toLocaleString('id-ID', { maximumFractionDigits: 0 })}
                       </span>
                     </div>
+                    {result.metrics.best_params && (
+                      <div className="result-detail-item">
+                        <span className="result-detail-label">Parameter Terbaik</span>
+                        <span className="result-detail-value" style={{ fontSize: '0.8rem' }}>
+                          {Object.entries(result.metrics.best_params).map(([k, v]) => `${k}: ${v}`).join(', ')}
+                        </span>
+                      </div>
+                    )}
                   </>
                 )}
               </div>

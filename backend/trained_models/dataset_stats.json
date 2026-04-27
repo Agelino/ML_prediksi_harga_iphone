@@ -1,6 +1,6 @@
 {
   "total_rows": 619,
-  "total_columns": 14,
+  "total_columns": 13,
   "columns": [
     "Model",
     "battery_health",
@@ -14,10 +14,12 @@
     "availability",
     "ios_updates",
     "Months_since_release",
-    "Exchange_rate_1_USD_to_LKR",
     "current_price(LKR)"
   ],
   "target_column": "current_price(LKR)",
+  "target_currency": "LKR",
+  "display_currency": "IDR",
+  "lkr_to_idr": 50,
   "description": {
     "battery_health": {
       "count": 619.0,
@@ -48,16 +50,6 @@
       "50%": 43.0,
       "75%": 62.0,
       "max": 110.0
-    },
-    "Exchange_rate_1_USD_to_LKR": {
-      "count": 619.0,
-      "mean": 322.91454959612275,
-      "std": 23.829016884365682,
-      "min": 293.0027,
-      "25%": 306.0182,
-      "50%": 321.65,
-      "75%": 341.85,
-      "max": 363.3
     },
     "current_price(LKR)": {
       "count": 619.0,

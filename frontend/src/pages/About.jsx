@@ -46,8 +46,7 @@ function About() {
     'availability': 'Kelengkapan (full-set / hanya-ponsel)',
     'ios_updates': 'Mendukung pembaruan iOS terbaru',
     'Months_since_release': 'Bulan sejak rilis',
-    'Exchange_rate_1_USD_to_LKR': 'Kurs tukar USD ke IDR (Rupiah)',
-    'current_price(LKR)': 'Harga jual dalam LKR (dikonversi ke Rupiah)',
+    'current_price(LKR)': 'Harga jual (target prediksi, ditampilkan dalam Rupiah)',
   }
 
   return (
@@ -234,6 +233,20 @@ function About() {
                       </div>
                       <span className="perf-bar-label">Akurasi R²</span>
                     </div>
+                    {/* Best Parameters from GridSearch */}
+                    {metrics.best_params && (
+                      <div className="perf-params">
+                        <span className="perf-params-title">⚙️ Parameter Terbaik (GridSearch)</span>
+                        <div className="perf-params-list">
+                          {Object.entries(metrics.best_params).map(([key, val]) => (
+                            <div key={key} className="perf-param-item">
+                              <code className="perf-param-key">{key}</code>
+                              <span className="perf-param-value">{val}</span>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
                   </div>
                 )
               })}

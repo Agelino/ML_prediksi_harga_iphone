@@ -77,7 +77,7 @@ function Home() {
             </div>
             <div className="stat-divider"></div>
             <div className="stat-item">
-              <span className="stat-value">13</span>
+              <span className="stat-value">12</span>
               <span className="stat-label">Fitur</span>
             </div>
             <div className="stat-divider"></div>

@@ -324,6 +324,54 @@
   text-align: right;
 }
 
+/* Best Parameters */
+.perf-params {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.perf-params-title {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.perf-params-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.perf-param-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 10px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 6px;
+  border: 1px solid var(--border-subtle);
+}
+
+.perf-param-key {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-blue);
+  background: rgba(59, 130, 246, 0.1);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.perf-param-value {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
 /* ===== LOADING ===== */
 .loading-screen {
   display: flex;
